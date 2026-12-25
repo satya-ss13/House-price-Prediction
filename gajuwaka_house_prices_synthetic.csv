@@ -1,0 +1,501 @@
+property_id,locality,property_type,bhk,area_sqft,bathrooms,balconies,floor,total_floors,age_years,furnishing,facing,parking_spaces,lift,gated_community,swimming_pool,gym,dist_bus_stand_km,dist_school_km,dist_hospital_km,price_inr_lakh
+GW0001,Gajuwaka,Independent House,3,1870,3,2,0,3,2,Unfurnished,East,0,0,0,0,0,2.0,1.3,3.2,71.25
+GW0002,Gajuwaka,Apartment,2,1200,2,1,8,15,9,Unfurnished,East,0,1,1,0,1,7.1,0.7,4.5,43.57
+GW0003,Gajuwaka,Apartment,3,1770,3,1,0,18,13,Unfurnished,North,2,1,1,1,1,1.6,3.7,3.6,63.27
+GW0004,Gajuwaka,Villa,3,1700,3,0,0,1,1,Semi-Furnished,South,0,0,1,0,1,0.6,0.4,2.8,87.49
+GW0005,Gajuwaka,Apartment,1,650,1,3,8,11,20,Semi-Furnished,South,1,1,1,1,1,4.3,0.2,3.3,21.15
+GW0006,Gajuwaka,Apartment,4,2140,4,3,9,11,7,Furnished,North,0,1,1,1,1,7.0,0.9,3.2,74.98
+GW0007,Gajuwaka,Apartment,3,1760,4,1,0,15,0,Semi-Furnished,South,0,1,1,0,0,2.9,3.3,2.3,65.87
+GW0008,Gajuwaka,Apartment,3,1620,3,2,2,4,13,Furnished,West,1,1,1,1,1,1.5,2.2,3.2,56.05
+GW0009,Gajuwaka,Independent House,2,1260,3,2,0,1,11,Semi-Furnished,North,2,0,1,0,1,7.9,2.6,2.4,44.17
+GW0010,Gajuwaka,Apartment,2,1310,2,2,15,20,13,Furnished,East,0,1,1,1,1,5.6,1.6,3.9,53.25
+GW0011,Gajuwaka,Apartment,2,1230,2,0,10,12,15,Semi-Furnished,North,2,1,1,1,1,6.9,0.5,4.9,39.66
+GW0012,Gajuwaka,Apartment,4,2200,4,3,13,14,9,Unfurnished,North,1,1,1,1,0,6.1,3.5,4.8,79.77
+GW0013,Gajuwaka,Apartment,3,1760,4,3,7,12,17,Furnished,East,2,1,1,0,1,5.7,0.9,4.2,57.1
+GW0014,Gajuwaka,Apartment,3,1680,3,3,13,21,7,Unfurnished,North,0,1,1,0,1,3.4,0.3,3.1,65.14
+GW0015,Gajuwaka,Apartment,2,1290,2,3,23,24,11,Unfurnished,North,2,1,0,0,0,2.9,2.4,3.8,41.72
+GW0016,Gajuwaka,Apartment,2,990,2,3,4,6,3,Unfurnished,West,0,1,1,0,1,5.9,0.5,1.1,36.33
+GW0017,Gajuwaka,Apartment,3,1670,3,2,7,15,13,Semi-Furnished,North,2,1,1,0,0,5.9,0.6,2.6,56.7
+GW0018,Gajuwaka,Apartment,1,450,1,0,3,4,5,Semi-Furnished,West,1,1,0,0,0,7.6,3.2,1.5,18.05
+GW0019,Gajuwaka,Apartment,3,1550,3,1,10,16,14,Semi-Furnished,West,1,1,1,1,0,4.8,2.1,0.3,56.0
+GW0020,Gajuwaka,Apartment,3,1860,4,0,9,10,16,Furnished,East,0,1,1,0,1,2.7,1.1,4.8,63.92
+GW0021,Gajuwaka,Apartment,3,1810,3,0,7,13,18,Unfurnished,West,1,1,1,0,0,4.2,1.5,4.4,58.09
+GW0022,Gajuwaka,Apartment,2,1110,2,3,14,16,19,Semi-Furnished,South,0,1,1,0,1,5.1,3.0,2.7,40.15
+GW0023,Gajuwaka,Apartment,4,2060,4,3,0,12,2,Unfurnished,South,1,1,1,1,1,3.7,0.5,1.5,72.5
+GW0024,Gajuwaka,Apartment,3,1380,3,2,0,14,2,Furnished,North,2,1,0,0,0,6.4,0.6,3.6,49.71
+GW0025,Gajuwaka,Independent House,3,1650,3,2,0,3,19,Unfurnished,North,0,0,0,0,0,4.9,2.5,2.3,50.7
+GW0026,Gajuwaka,Apartment,2,1460,1,0,14,25,7,Unfurnished,North,0,1,1,1,1,0.6,2.5,4.1,56.1
+GW0027,Gajuwaka,Independent House,2,1240,1,0,0,2,0,Semi-Furnished,West,0,0,1,1,0,4.8,3.9,5.0,54.63
+GW0028,Gajuwaka,Apartment,1,610,1,3,3,14,6,Semi-Furnished,West,0,1,1,0,1,5.3,1.6,1.9,20.47
+GW0029,Gajuwaka,Apartment,2,1240,2,1,4,26,17,Semi-Furnished,North,0,1,1,1,1,7.4,0.4,1.4,42.92
+GW0030,Gajuwaka,Apartment,3,1540,3,2,16,18,7,Semi-Furnished,South,0,1,1,1,1,3.6,2.2,1.6,54.68
+GW0031,Gajuwaka,Apartment,3,1680,2,1,7,9,1,Semi-Furnished,West,1,1,1,1,0,4.8,2.6,0.7,67.7
+GW0032,Gajuwaka,Apartment,4,2240,4,0,13,20,15,Semi-Furnished,North,0,1,0,0,0,4.1,0.7,2.2,76.99
+GW0033,Gajuwaka,Apartment,2,1180,2,3,3,7,4,Unfurnished,West,2,1,1,0,1,4.5,2.3,0.4,44.68
+GW0034,Gajuwaka,Apartment,2,1280,2,3,2,4,7,Unfurnished,West,2,1,1,0,1,1.0,1.0,0.8,45.9
+GW0035,Gajuwaka,Apartment,2,1230,3,2,0,21,0,Unfurnished,West,2,1,1,0,1,7.2,3.4,1.6,42.24
+GW0036,Gajuwaka,Apartment,2,1260,2,1,3,17,12,Unfurnished,East,1,1,1,0,1,7.3,3.4,1.1,40.58
+GW0037,Gajuwaka,Apartment,2,1110,2,2,22,24,9,Semi-Furnished,West,0,1,0,0,0,4.6,1.8,3.7,36.96
+GW0038,Gajuwaka,Apartment,2,1290,1,3,4,13,18,Semi-Furnished,North,2,1,1,1,1,4.7,3.9,0.8,43.63
+GW0039,Gajuwaka,Apartment,2,1370,2,2,19,27,7,Semi-Furnished,North,0,1,0,0,0,0.9,3.9,4.4,47.01
+GW0040,Gajuwaka,Apartment,3,1600,2,1,11,15,4,Semi-Furnished,South,1,1,0,0,0,5.0,0.7,1.3,62.63
+GW0041,Gajuwaka,Apartment,2,1090,2,1,7,23,3,Semi-Furnished,East,1,1,0,0,0,3.7,1.6,0.8,42.57
+GW0042,Gajuwaka,Apartment,3,1860,3,2,1,6,4,Semi-Furnished,South,2,1,1,0,0,5.8,2.5,0.3,71.23
+GW0043,Gajuwaka,Villa,3,1690,4,1,0,1,9,Unfurnished,South,1,0,1,0,1,0.9,0.5,3.7,89.23
+GW0044,Gajuwaka,Apartment,2,1340,2,2,2,25,1,Unfurnished,West,2,1,0,0,0,5.8,1.7,1.5,47.25
+GW0045,Gajuwaka,Apartment,3,1660,3,0,13,26,8,Semi-Furnished,West,2,1,0,0,0,2.7,1.2,2.7,58.54
+GW0046,Gajuwaka,Independent House,3,1870,3,0,0,1,17,Semi-Furnished,West,1,0,1,1,0,5.4,3.8,0.8,64.84
+GW0047,Gajuwaka,Villa,2,1200,3,3,0,1,16,Unfurnished,North,2,0,0,0,0,5.2,1.8,4.9,46.05
+GW0048,Gajuwaka,Apartment,2,1220,2,1,3,4,13,Unfurnished,South,0,1,1,1,0,2.2,3.1,0.9,41.52
+GW0049,Gajuwaka,Independent House,3,1880,3,1,0,3,18,Semi-Furnished,North,2,0,1,1,1,3.8,1.7,2.2,66.6
+GW0050,Gajuwaka,Independent House,2,1150,2,2,0,2,16,Semi-Furnished,North,0,0,0,0,0,6.8,0.7,4.3,32.54
+GW0051,Gajuwaka,Apartment,2,1090,2,1,3,10,13,Unfurnished,North,2,1,1,1,1,5.0,3.5,1.5,35.9
+GW0052,Gajuwaka,Apartment,1,620,2,3,7,24,18,Semi-Furnished,East,1,1,1,1,1,1.0,0.2,1.6,22.68
+GW0053,Gajuwaka,Apartment,3,1760,3,0,5,28,2,Furnished,North,2,1,0,0,0,3.8,0.4,4.1,71.63
+GW0054,Gajuwaka,Apartment,3,1540,3,3,11,11,17,Unfurnished,East,0,1,0,0,0,2.8,1.6,1.6,51.73
+GW0055,Gajuwaka,Apartment,3,1780,2,0,4,24,6,Furnished,South,1,1,0,0,0,5.3,2.8,0.3,74.49
+GW0056,Gajuwaka,Apartment,3,1650,3,1,18,25,15,Unfurnished,South,2,1,1,0,1,5.1,1.5,2.3,57.79
+GW0057,Gajuwaka,Apartment,2,1320,3,2,10,17,19,Semi-Furnished,North,0,1,0,0,0,0.6,0.5,0.4,45.82
+GW0058,Gajuwaka,Apartment,3,1450,3,3,13,21,10,Semi-Furnished,West,0,1,1,0,1,5.1,1.4,4.6,54.69
+GW0059,Gajuwaka,Apartment,2,1100,2,0,2,11,1,Unfurnished,North,0,1,1,0,1,6.0,1.1,3.3,45.95
+GW0060,Gajuwaka,Independent House,2,1000,3,2,0,3,7,Furnished,North,0,0,1,1,1,6.3,0.2,3.0,48.18
+GW0061,Gajuwaka,Apartment,3,1620,4,0,18,30,8,Semi-Furnished,North,1,1,0,0,0,0.9,2.2,1.2,65.69
+GW0062,Gajuwaka,Apartment,2,1220,2,0,9,30,19,Furnished,North,1,1,0,0,0,2.8,0.6,3.6,41.2
+GW0063,Gajuwaka,Apartment,3,1690,3,3,16,23,19,Unfurnished,East,0,1,0,0,0,3.7,1.3,3.5,49.83
+GW0064,Gajuwaka,Independent House,3,1680,3,2,0,1,11,Furnished,East,0,0,1,1,1,1.8,2.6,0.6,74.08
+GW0065,Gajuwaka,Villa,3,1690,3,1,0,2,19,Furnished,West,0,0,1,1,1,3.7,3.0,4.4,71.81
+GW0066,Gajuwaka,Independent House,3,1730,3,2,0,1,9,Semi-Furnished,North,2,0,1,1,1,1.0,1.2,3.0,80.7
+GW0067,Gajuwaka,Independent House,3,1600,3,1,0,2,8,Unfurnished,West,2,0,1,0,0,1.3,1.5,4.0,62.94
+GW0068,Gajuwaka,Apartment,2,1270,3,1,0,18,17,Semi-Furnished,North,0,1,1,1,1,5.5,1.1,1.5,40.46
+GW0069,Gajuwaka,Apartment,1,740,2,1,17,18,14,Semi-Furnished,West,0,1,1,1,1,2.5,3.8,0.9,22.56
+GW0070,Gajuwaka,Apartment,2,1230,2,1,0,7,10,Furnished,South,0,1,0,0,0,5.8,0.9,3.6,46.64
+GW0071,Gajuwaka,Apartment,2,1250,3,3,24,25,9,Semi-Furnished,West,2,1,0,0,0,0.9,0.9,4.0,47.35
+GW0072,Gajuwaka,Villa,2,1220,2,1,0,2,14,Unfurnished,South,2,0,0,0,0,4.7,1.9,2.1,50.84
+GW0073,Gajuwaka,Apartment,3,1930,3,1,6,6,15,Unfurnished,West,2,1,1,1,1,3.4,0.9,0.4,73.07
+GW0074,Gajuwaka,Apartment,2,1180,2,2,29,30,10,Semi-Furnished,West,0,1,1,1,1,6.5,0.8,4.1,44.55
+GW0075,Gajuwaka,Apartment,1,640,1,3,3,9,0,Furnished,North,1,1,1,1,1,6.4,0.6,1.3,29.81
+GW0076,Gajuwaka,Apartment,2,1110,2,1,3,4,2,Unfurnished,West,0,1,1,1,0,3.3,2.6,1.9,39.46
+GW0077,Gajuwaka,Apartment,2,1080,2,3,1,6,3,Semi-Furnished,East,2,1,1,1,1,5.2,2.5,3.3,51.92
+GW0078,Gajuwaka,Apartment,3,1570,3,1,8,16,9,Furnished,West,1,1,1,0,0,2.2,2.7,0.8,65.74
+GW0079,Gajuwaka,Villa,3,1610,3,2,0,3,12,Unfurnished,South,0,0,1,0,0,4.9,3.1,0.6,68.31
+GW0080,Gajuwaka,Apartment,3,1700,3,3,13,26,16,Unfurnished,East,2,1,1,1,1,1.1,1.4,0.4,67.56
+GW0081,Gajuwaka,Independent House,3,1750,3,1,0,2,4,Semi-Furnished,West,1,0,1,1,0,3.8,3.7,4.6,71.1
+GW0082,Gajuwaka,Apartment,2,1200,2,0,5,12,16,Semi-Furnished,North,1,1,1,1,1,1.9,3.0,1.8,41.74
+GW0083,Gajuwaka,Apartment,3,1630,3,2,0,4,13,Unfurnished,North,0,1,1,0,1,7.1,3.3,3.4,55.95
+GW0084,Gajuwaka,Apartment,2,1290,2,0,5,16,1,Furnished,West,0,1,1,0,1,3.8,2.9,4.9,47.09
+GW0085,Gajuwaka,Independent House,1,750,2,1,0,3,7,Semi-Furnished,East,2,0,1,1,1,4.9,1.6,3.4,34.26
+GW0086,Gajuwaka,Apartment,1,650,1,3,16,30,6,Furnished,East,0,1,1,1,1,3.2,1.3,2.8,28.65
+GW0087,Gajuwaka,Independent House,3,1640,2,1,0,2,18,Furnished,West,0,0,1,1,1,2.7,1.8,2.7,72.18
+GW0088,Gajuwaka,Apartment,2,1250,2,2,7,16,19,Furnished,South,2,1,1,0,1,2.0,0.6,2.1,38.7
+GW0089,Gajuwaka,Apartment,2,1210,2,2,1,4,17,Semi-Furnished,East,0,1,0,0,0,7.3,1.9,3.1,39.56
+GW0090,Gajuwaka,Independent House,2,1030,2,0,0,1,11,Unfurnished,South,1,0,1,1,1,6.5,0.4,4.8,37.42
+GW0091,Gajuwaka,Apartment,2,1180,1,1,6,9,10,Semi-Furnished,North,2,1,1,0,1,1.5,0.2,4.0,43.95
+GW0092,Gajuwaka,Apartment,3,1740,3,2,5,5,6,Unfurnished,East,1,1,1,1,1,6.1,3.7,2.3,59.38
+GW0093,Gajuwaka,Villa,2,1090,1,0,0,3,16,Semi-Furnished,West,1,0,1,0,0,3.6,2.8,1.9,42.82
+GW0094,Gajuwaka,Apartment,2,1210,2,1,29,29,1,Unfurnished,East,0,1,1,0,0,0.6,2.3,4.5,53.12
+GW0095,Gajuwaka,Apartment,2,1030,3,1,25,30,5,Semi-Furnished,South,1,1,0,0,0,4.5,1.5,0.9,35.96
+GW0096,Gajuwaka,Apartment,3,1860,3,3,0,11,2,Unfurnished,North,1,1,1,1,1,1.5,2.4,4.3,80.44
+GW0097,Gajuwaka,Apartment,2,1330,2,0,10,25,10,Unfurnished,West,1,1,1,0,1,2.1,3.6,1.5,46.16
+GW0098,Gajuwaka,Apartment,1,640,1,3,6,17,6,Unfurnished,West,0,1,1,1,0,5.7,2.7,3.7,20.97
+GW0099,Gajuwaka,Apartment,2,1230,2,1,0,5,4,Semi-Furnished,North,0,1,1,0,1,2.4,2.5,4.1,46.74
+GW0100,Gajuwaka,Apartment,4,1960,5,2,1,6,7,Semi-Furnished,East,2,1,1,1,0,7.2,1.9,2.5,74.6
+GW0101,Gajuwaka,Independent House,4,2100,5,2,0,2,18,Unfurnished,West,2,0,1,0,1,5.4,1.5,1.2,70.64
+GW0102,Gajuwaka,Apartment,3,1680,2,1,5,15,11,Furnished,East,2,1,1,1,1,6.7,2.9,4.3,63.69
+GW0103,Gajuwaka,Apartment,2,1070,1,3,0,4,17,Furnished,North,0,1,0,0,0,5.1,3.9,2.0,34.74
+GW0104,Gajuwaka,Apartment,4,2310,4,0,8,29,19,Unfurnished,North,2,1,0,0,0,7.0,1.8,1.8,70.04
+GW0105,Gajuwaka,Villa,3,1930,3,0,0,1,18,Semi-Furnished,West,0,0,0,0,0,3.2,1.7,2.7,74.31
+GW0106,Gajuwaka,Apartment,3,1580,4,3,3,17,7,Semi-Furnished,East,1,1,1,1,1,4.6,1.8,2.3,57.29
+GW0107,Gajuwaka,Apartment,2,1100,2,2,3,30,18,Unfurnished,West,0,1,0,0,0,4.4,1.8,3.5,31.77
+GW0108,Gajuwaka,Apartment,2,1220,1,3,23,30,19,Semi-Furnished,South,2,1,1,1,1,7.3,4.0,0.9,40.97
+GW0109,Gajuwaka,Independent House,1,850,1,1,0,3,20,Unfurnished,East,0,0,1,1,1,1.7,2.9,2.3,27.4
+GW0110,Gajuwaka,Apartment,4,2100,4,0,5,10,7,Furnished,East,2,1,0,0,0,4.8,1.6,4.5,74.73
+GW0111,Gajuwaka,Apartment,2,1220,2,0,17,27,4,Furnished,East,0,1,1,1,1,6.2,1.6,0.5,48.2
+GW0112,Gajuwaka,Apartment,2,1390,2,1,16,17,12,Furnished,South,2,1,0,0,0,3.3,1.8,2.4,49.85
+GW0113,Gajuwaka,Apartment,2,1010,2,0,20,23,19,Semi-Furnished,East,1,1,0,0,0,7.0,0.3,3.4,28.81
+GW0114,Gajuwaka,Apartment,3,1570,3,3,0,27,18,Semi-Furnished,North,0,1,1,1,1,3.3,2.2,4.5,54.28
+GW0115,Gajuwaka,Apartment,2,1140,2,0,8,8,11,Furnished,South,0,1,1,0,1,1.8,3.3,3.1,38.73
+GW0116,Gajuwaka,Apartment,3,1650,4,3,1,16,3,Unfurnished,North,2,1,1,0,1,4.9,2.7,4.2,55.82
+GW0117,Gajuwaka,Apartment,3,1800,4,0,0,7,8,Unfurnished,West,0,1,0,0,0,3.7,1.0,1.3,58.54
+GW0118,Gajuwaka,Independent House,3,1740,3,0,0,3,14,Semi-Furnished,East,0,0,0,0,0,0.6,3.0,2.0,65.66
+GW0119,Gajuwaka,Apartment,2,990,1,1,11,15,11,Unfurnished,East,1,1,1,1,1,1.0,2.9,4.7,34.01
+GW0120,Gajuwaka,Apartment,3,1770,3,0,2,27,7,Unfurnished,East,0,1,1,1,1,2.0,1.2,4.5,65.42
+GW0121,Gajuwaka,Villa,3,1650,4,1,0,1,7,Unfurnished,South,0,0,1,0,0,6.3,2.6,2.9,70.14
+GW0122,Gajuwaka,Apartment,3,1850,3,1,3,14,1,Semi-Furnished,East,1,1,1,0,1,7.2,2.5,2.5,70.8
+GW0123,Gajuwaka,Apartment,1,600,1,2,5,12,6,Unfurnished,East,2,1,1,1,1,4.6,3.4,2.4,23.5
+GW0124,Gajuwaka,Villa,2,1120,2,2,0,3,14,Unfurnished,South,2,0,0,0,0,1.3,0.7,0.6,45.5
+GW0125,Gajuwaka,Apartment,1,730,1,0,9,28,5,Unfurnished,West,2,1,1,0,1,4.5,0.9,4.5,30.51
+GW0126,Gajuwaka,Apartment,2,1270,2,0,6,30,20,Semi-Furnished,West,0,1,0,0,0,6.9,2.0,4.1,36.73
+GW0127,Gajuwaka,Apartment,2,1240,2,0,1,10,1,Furnished,North,1,1,1,1,0,6.1,0.4,2.4,48.08
+GW0128,Gajuwaka,Apartment,2,1000,2,0,1,9,12,Unfurnished,North,0,1,1,0,0,2.7,1.8,1.6,33.6
+GW0129,Gajuwaka,Apartment,2,1250,2,0,3,23,10,Semi-Furnished,South,2,1,1,1,1,1.4,3.2,1.9,49.61
+GW0130,Gajuwaka,Apartment,3,1600,3,1,7,12,17,Semi-Furnished,West,1,1,0,0,0,7.3,0.8,0.9,51.36
+GW0131,Gajuwaka,Apartment,2,1220,2,2,4,9,18,Unfurnished,North,0,1,1,1,0,6.9,1.9,3.7,34.54
+GW0132,Gajuwaka,Apartment,4,2070,4,1,2,4,11,Furnished,South,2,1,1,0,1,0.9,4.0,2.9,86.06
+GW0133,Gajuwaka,Apartment,3,1760,3,1,12,14,13,Semi-Furnished,West,0,1,1,0,1,6.7,2.1,1.4,58.92
+GW0134,Gajuwaka,Apartment,2,1100,2,1,8,14,14,Semi-Furnished,West,0,1,0,0,0,1.2,2.1,3.2,40.9
+GW0135,Gajuwaka,Independent House,3,1570,3,2,0,3,10,Unfurnished,South,2,0,1,1,1,1.0,2.3,4.9,72.59
+GW0136,Gajuwaka,Independent House,1,750,2,1,0,3,3,Unfurnished,East,1,0,1,1,1,6.2,0.9,0.9,32.67
+GW0137,Gajuwaka,Apartment,4,2260,3,0,7,23,9,Furnished,East,2,1,0,0,0,4.5,0.8,2.5,82.7
+GW0138,Gajuwaka,Apartment,2,1120,3,1,19,22,5,Semi-Furnished,North,1,1,0,0,0,3.6,2.8,2.6,44.05
+GW0139,Gajuwaka,Apartment,3,1870,2,0,5,16,9,Furnished,South,2,1,1,1,1,7.3,1.7,1.1,69.8
+GW0140,Gajuwaka,Apartment,1,620,1,1,1,8,12,Furnished,East,1,1,1,1,0,6.8,1.3,2.8,24.84
+GW0141,Gajuwaka,Villa,2,1190,2,3,0,1,4,Unfurnished,South,0,0,1,1,1,0.9,0.3,3.1,62.1
+GW0142,Gajuwaka,Apartment,2,1220,1,1,9,22,5,Semi-Furnished,South,0,1,1,1,1,5.1,3.4,1.0,46.24
+GW0143,Gajuwaka,Apartment,4,2160,3,0,1,14,17,Semi-Furnished,South,2,1,1,0,1,6.3,0.3,1.0,66.74
+GW0144,Gajuwaka,Independent House,3,1760,2,2,0,2,7,Semi-Furnished,West,0,0,1,1,1,4.6,3.0,4.3,68.01
+GW0145,Gajuwaka,Apartment,2,1130,2,0,3,17,4,Unfurnished,West,1,1,1,0,0,7.9,1.7,1.8,40.77
+GW0146,Gajuwaka,Apartment,2,1140,2,0,12,13,14,Unfurnished,North,0,1,1,0,0,5.6,2.5,3.3,33.98
+GW0147,Gajuwaka,Apartment,2,1340,1,0,12,14,15,Semi-Furnished,East,0,1,1,0,1,1.3,1.1,3.2,51.95
+GW0148,Gajuwaka,Apartment,2,1080,2,3,5,13,17,Semi-Furnished,South,1,1,1,1,1,2.0,0.8,4.2,34.3
+GW0149,Gajuwaka,Apartment,2,920,2,3,7,12,15,Semi-Furnished,North,0,1,1,1,1,6.7,2.2,3.8,30.66
+GW0150,Gajuwaka,Apartment,1,850,1,2,13,23,20,Unfurnished,West,1,1,1,0,1,8.0,2.8,4.3,26.38
+GW0151,Gajuwaka,Independent House,3,1990,2,2,0,2,12,Unfurnished,North,2,0,0,0,0,1.2,0.9,3.2,63.92
+GW0152,Gajuwaka,Independent House,3,1670,4,2,0,2,6,Furnished,North,0,0,1,1,1,1.3,1.9,2.4,89.17
+GW0153,Gajuwaka,Independent House,2,980,2,2,0,2,18,Semi-Furnished,North,0,0,1,1,1,6.2,1.9,2.1,33.48
+GW0154,Gajuwaka,Apartment,3,1680,3,2,2,13,5,Semi-Furnished,South,0,1,1,1,1,1.0,1.0,2.1,69.7
+GW0155,Gajuwaka,Apartment,2,1160,2,3,4,6,6,Semi-Furnished,South,2,1,1,1,1,1.0,2.3,2.3,50.45
+GW0156,Gajuwaka,Independent House,3,1690,2,2,0,2,17,Semi-Furnished,South,1,0,1,0,1,7.2,0.8,0.9,61.58
+GW0157,Gajuwaka,Apartment,2,1070,2,0,3,5,18,Semi-Furnished,North,1,1,1,1,1,6.5,2.1,2.3,34.77
+GW0158,Gajuwaka,Apartment,3,1770,3,1,14,19,7,Semi-Furnished,North,0,1,0,0,0,7.1,0.6,2.1,64.62
+GW0159,Gajuwaka,Apartment,3,1770,3,3,11,11,15,Furnished,West,2,1,1,0,1,5.4,2.0,0.5,64.74
+GW0160,Gajuwaka,Apartment,3,1550,3,1,2,9,19,Furnished,East,0,1,1,1,1,2.9,1.4,1.6,60.32
+GW0161,Gajuwaka,Apartment,2,1270,2,0,0,5,16,Furnished,West,2,1,1,0,1,7.3,1.9,3.8,43.49
+GW0162,Gajuwaka,Villa,4,2460,4,3,0,2,0,Semi-Furnished,South,0,0,1,1,1,2.7,1.8,3.0,154.32
+GW0163,Gajuwaka,Apartment,2,1210,2,2,0,15,13,Semi-Furnished,East,2,1,0,0,0,2.6,3.7,4.1,44.43
+GW0164,Gajuwaka,Apartment,1,630,1,2,0,13,3,Semi-Furnished,North,0,1,1,0,0,7.1,2.1,2.9,20.0
+GW0165,Gajuwaka,Independent House,3,1690,3,1,0,3,17,Furnished,East,0,0,0,0,0,5.6,3.3,4.3,70.13
+GW0166,Gajuwaka,Apartment,2,1260,2,0,5,5,1,Semi-Furnished,West,1,1,0,0,0,7.2,1.1,4.0,44.31
+GW0167,Gajuwaka,Apartment,3,1520,3,1,14,19,20,Semi-Furnished,East,0,1,1,0,0,1.7,1.5,0.8,54.88
+GW0168,Gajuwaka,Independent House,3,1730,2,1,0,2,3,Semi-Furnished,North,0,0,1,0,1,7.6,0.5,4.9,71.28
+GW0169,Gajuwaka,Apartment,2,1150,1,3,1,18,8,Semi-Furnished,South,1,1,1,0,1,5.1,1.8,0.4,45.05
+GW0170,Gajuwaka,Apartment,4,2430,4,1,0,7,4,Semi-Furnished,South,0,1,0,0,0,5.5,2.7,3.1,81.94
+GW0171,Gajuwaka,Apartment,2,1170,2,0,9,29,17,Unfurnished,North,1,1,1,1,1,7.4,3.4,4.0,37.85
+GW0172,Gajuwaka,Apartment,2,1370,2,1,0,10,8,Semi-Furnished,East,2,1,1,0,1,3.4,2.4,1.9,51.98
+GW0173,Gajuwaka,Apartment,2,1070,2,3,20,22,15,Semi-Furnished,North,0,1,0,0,0,5.9,2.6,3.1,37.46
+GW0174,Gajuwaka,Apartment,4,2290,5,1,1,24,1,Unfurnished,East,1,1,0,0,0,5.3,0.9,2.0,86.81
+GW0175,Gajuwaka,Apartment,2,1230,1,1,7,13,9,Furnished,West,0,1,1,0,1,6.4,0.3,0.6,47.81
+GW0176,Gajuwaka,Apartment,1,570,1,2,6,7,19,Semi-Furnished,North,1,1,1,1,1,7.2,3.2,0.3,15.09
+GW0177,Gajuwaka,Apartment,2,1210,2,2,9,12,19,Unfurnished,North,0,1,0,0,0,5.6,0.8,0.7,33.77
+GW0178,Gajuwaka,Independent House,4,2360,4,1,0,1,4,Furnished,East,0,0,1,1,1,1.0,0.5,0.8,119.21
+GW0179,Gajuwaka,Apartment,3,1670,4,3,13,28,8,Semi-Furnished,South,0,1,0,0,0,1.9,3.8,3.2,61.99
+GW0180,Gajuwaka,Apartment,3,1520,4,2,16,29,8,Semi-Furnished,West,2,1,1,0,1,7.7,3.9,2.8,59.03
+GW0181,Gajuwaka,Apartment,3,1710,4,0,8,10,11,Semi-Furnished,South,0,1,1,0,1,7.8,2.5,2.4,55.73
+GW0182,Gajuwaka,Apartment,3,1610,3,1,8,20,11,Furnished,North,2,1,0,0,0,7.8,1.6,3.6,54.55
+GW0183,Gajuwaka,Apartment,2,1150,2,3,2,8,2,Semi-Furnished,North,2,1,1,1,1,0.8,3.4,0.4,54.74
+GW0184,Gajuwaka,Apartment,2,1180,2,1,19,23,16,Semi-Furnished,North,1,1,1,1,1,3.4,1.0,1.6,35.26
+GW0185,Gajuwaka,Villa,3,1520,3,2,0,1,4,Unfurnished,South,0,0,1,1,1,6.2,1.8,4.0,75.52
+GW0186,Gajuwaka,Apartment,3,1530,3,2,11,23,6,Semi-Furnished,East,2,1,1,1,0,6.1,1.6,4.6,58.35
+GW0187,Gajuwaka,Independent House,2,1240,2,2,0,3,17,Semi-Furnished,North,2,0,0,0,0,1.1,3.7,2.4,42.52
+GW0188,Gajuwaka,Villa,1,610,1,3,0,3,14,Semi-Furnished,East,0,0,1,1,0,5.1,3.7,0.7,27.57
+GW0189,Gajuwaka,Apartment,3,1430,3,0,16,17,8,Semi-Furnished,West,2,1,1,1,1,1.6,2.7,4.1,64.02
+GW0190,Gajuwaka,Apartment,2,1280,2,2,13,13,19,Furnished,South,2,1,1,0,1,4.2,0.6,4.5,46.69
+GW0191,Gajuwaka,Apartment,4,2260,3,2,7,18,8,Semi-Furnished,South,0,1,0,0,0,2.3,2.0,2.2,80.36
+GW0192,Gajuwaka,Villa,2,1110,1,0,0,2,11,Unfurnished,West,0,0,1,0,1,0.9,1.1,1.4,54.21
+GW0193,Gajuwaka,Apartment,2,1050,2,2,4,7,5,Furnished,West,2,1,0,0,0,1.1,3.6,0.5,45.02
+GW0194,Gajuwaka,Apartment,3,1800,3,0,15,18,3,Semi-Furnished,North,0,1,0,0,0,7.3,0.7,3.1,64.16
+GW0195,Gajuwaka,Independent House,2,1230,2,1,0,1,10,Furnished,West,1,0,1,0,1,6.1,0.4,4.6,47.45
+GW0196,Gajuwaka,Apartment,2,1450,2,1,0,18,11,Furnished,East,0,1,0,0,0,7.5,2.9,3.5,45.86
+GW0197,Gajuwaka,Apartment,3,1760,3,0,7,25,16,Furnished,West,2,1,1,1,1,4.0,1.9,1.8,67.59
+GW0198,Gajuwaka,Apartment,3,1750,3,3,4,8,8,Semi-Furnished,West,0,1,1,1,1,3.6,3.4,3.3,66.45
+GW0199,Gajuwaka,Villa,2,1170,2,0,0,3,18,Semi-Furnished,North,0,0,1,0,1,3.2,0.5,4.2,45.23
+GW0200,Gajuwaka,Independent House,2,1280,2,1,0,1,12,Unfurnished,South,0,0,0,0,0,5.1,3.2,2.5,38.99
+GW0201,Gajuwaka,Apartment,3,1780,3,3,1,13,1,Semi-Furnished,North,0,1,0,0,0,3.1,0.3,4.2,72.12
+GW0202,Gajuwaka,Apartment,4,2370,4,3,3,4,15,Semi-Furnished,West,1,1,0,0,0,6.1,0.3,2.1,70.32
+GW0203,Gajuwaka,Apartment,2,1130,2,0,5,5,12,Semi-Furnished,North,0,1,0,0,0,6.5,2.0,1.9,36.59
+GW0204,Gajuwaka,Apartment,2,1140,2,1,20,29,8,Furnished,South,2,1,1,1,0,7.1,1.0,3.0,48.05
+GW0205,Gajuwaka,Apartment,1,620,1,2,16,20,9,Unfurnished,West,1,1,0,0,0,2.3,2.5,2.5,19.81
+GW0206,Gajuwaka,Independent House,2,1280,1,3,0,2,6,Semi-Furnished,West,0,0,0,0,0,4.5,0.3,4.9,50.16
+GW0207,Gajuwaka,Apartment,2,1350,1,3,9,10,12,Semi-Furnished,East,2,1,1,1,1,2.2,0.3,2.7,51.86
+GW0208,Gajuwaka,Apartment,3,1660,3,2,2,5,11,Semi-Furnished,South,1,1,1,1,0,0.8,3.0,2.1,64.55
+GW0209,Gajuwaka,Apartment,2,1140,3,0,1,29,9,Unfurnished,South,2,1,1,1,1,5.8,1.0,2.2,44.15
+GW0210,Gajuwaka,Apartment,2,1220,2,3,2,6,5,Unfurnished,East,0,1,0,0,0,4.6,2.7,2.9,38.67
+GW0211,Gajuwaka,Apartment,3,1680,3,0,8,24,8,Furnished,West,2,1,1,1,1,5.9,3.0,2.0,68.88
+GW0212,Gajuwaka,Apartment,3,1810,4,0,5,10,10,Semi-Furnished,West,1,1,0,0,0,1.2,0.4,3.7,69.72
+GW0213,Gajuwaka,Apartment,2,940,2,2,3,13,9,Unfurnished,South,2,1,1,1,0,8.0,3.1,2.1,31.41
+GW0214,Gajuwaka,Independent House,3,1620,3,2,0,1,6,Unfurnished,East,1,0,1,0,1,8.0,1.2,2.1,62.67
+GW0215,Gajuwaka,Apartment,3,1620,4,0,11,26,12,Semi-Furnished,East,2,1,1,0,0,4.0,1.7,3.2,60.51
+GW0216,Gajuwaka,Apartment,3,1450,2,0,1,4,4,Unfurnished,West,1,1,1,0,1,7.0,0.5,0.6,53.15
+GW0217,Gajuwaka,Villa,2,1080,2,2,0,1,10,Semi-Furnished,North,0,0,0,0,0,2.3,3.4,3.4,50.36
+GW0218,Gajuwaka,Apartment,2,1090,2,1,3,11,2,Semi-Furnished,East,0,1,1,0,1,6.0,2.3,2.7,44.32
+GW0219,Gajuwaka,Apartment,4,2210,4,2,9,11,9,Unfurnished,North,2,1,0,0,0,7.1,2.1,2.4,67.04
+GW0220,Gajuwaka,Apartment,2,1310,2,1,2,9,16,Semi-Furnished,North,2,1,1,0,1,6.6,3.9,3.7,45.25
+GW0221,Gajuwaka,Independent House,2,1160,2,2,0,3,17,Unfurnished,South,1,0,0,0,0,6.6,1.5,3.9,39.9
+GW0222,Gajuwaka,Apartment,2,1080,1,1,5,14,14,Unfurnished,East,2,1,1,0,1,4.0,3.6,4.3,37.37
+GW0223,Gajuwaka,Independent House,3,1700,3,1,0,2,15,Furnished,East,0,0,1,1,1,6.6,2.9,2.1,58.89
+GW0224,Gajuwaka,Apartment,4,2350,4,1,2,14,1,Semi-Furnished,East,0,1,1,1,1,5.7,3.7,1.8,95.17
+GW0225,Gajuwaka,Apartment,2,1080,2,2,24,30,7,Furnished,South,1,1,1,1,0,1.5,3.6,3.7,46.78
+GW0226,Gajuwaka,Apartment,4,2130,3,2,12,13,13,Unfurnished,North,1,1,1,0,1,1.4,4.0,3.0,69.39
+GW0227,Gajuwaka,Apartment,1,730,2,2,2,13,16,Unfurnished,North,2,1,0,0,0,6.3,0.7,3.3,21.0
+GW0228,Gajuwaka,Apartment,3,1690,3,2,7,12,12,Semi-Furnished,South,2,1,1,1,1,5.2,3.2,2.9,55.3
+GW0229,Gajuwaka,Apartment,3,1780,3,0,7,12,17,Semi-Furnished,North,0,1,1,1,0,4.4,3.3,3.9,60.66
+GW0230,Gajuwaka,Villa,2,1190,1,3,0,1,5,Furnished,East,2,0,1,1,1,7.3,2.6,1.2,62.9
+GW0231,Gajuwaka,Apartment,2,1270,2,2,9,20,3,Unfurnished,North,1,1,1,0,1,5.4,1.3,2.9,42.43
+GW0232,Gajuwaka,Apartment,2,1080,2,2,3,4,1,Furnished,North,2,1,1,0,1,3.5,3.9,1.0,47.82
+GW0233,Gajuwaka,Apartment,4,2230,4,3,10,10,12,Furnished,East,0,1,1,1,1,3.6,1.0,2.2,85.61
+GW0234,Gajuwaka,Apartment,3,1690,3,3,8,9,13,Semi-Furnished,North,0,1,0,0,0,5.0,2.1,3.4,56.34
+GW0235,Gajuwaka,Apartment,4,2100,5,2,1,11,5,Unfurnished,West,0,1,0,0,0,6.2,2.2,2.6,68.05
+GW0236,Gajuwaka,Apartment,3,1540,4,3,5,24,16,Semi-Furnished,East,2,1,1,1,1,4.7,0.8,2.1,50.92
+GW0237,Gajuwaka,Apartment,2,1270,1,1,9,20,15,Unfurnished,West,0,1,1,0,1,4.3,2.9,4.5,38.75
+GW0238,Gajuwaka,Apartment,3,1670,2,2,4,30,7,Semi-Furnished,West,2,1,1,0,1,6.0,0.5,3.9,59.66
+GW0239,Gajuwaka,Independent House,1,560,1,1,0,2,5,Semi-Furnished,West,2,0,1,1,0,5.8,2.8,2.8,24.05
+GW0240,Gajuwaka,Independent House,2,1180,2,2,0,1,15,Furnished,West,0,0,1,0,1,6.7,3.4,4.8,43.97
+GW0241,Gajuwaka,Apartment,3,1830,2,0,0,5,14,Semi-Furnished,North,2,1,0,0,0,1.0,1.5,2.3,61.82
+GW0242,Gajuwaka,Apartment,3,1460,4,3,0,17,3,Semi-Furnished,West,0,1,1,0,1,6.2,2.9,4.0,53.26
+GW0243,Gajuwaka,Apartment,2,1030,2,0,7,25,5,Semi-Furnished,West,0,1,1,1,1,4.4,0.8,1.1,39.5
+GW0244,Gajuwaka,Villa,2,1090,2,2,0,2,10,Semi-Furnished,South,1,0,0,0,0,1.1,3.4,1.6,59.35
+GW0245,Gajuwaka,Independent House,3,1870,3,0,0,2,10,Furnished,East,0,0,1,1,1,5.6,3.8,1.9,74.67
+GW0246,Gajuwaka,Villa,3,1740,4,0,0,2,3,Unfurnished,West,0,0,0,0,0,5.9,0.8,0.8,74.49
+GW0247,Gajuwaka,Apartment,3,1790,2,3,1,4,19,Furnished,East,0,1,1,1,1,4.4,2.8,2.7,74.39
+GW0248,Gajuwaka,Apartment,2,1060,2,3,1,24,8,Furnished,South,1,1,1,1,1,6.5,2.1,1.2,41.51
+GW0249,Gajuwaka,Apartment,2,1070,2,0,2,5,8,Furnished,East,0,1,0,0,0,2.8,2.2,3.3,36.11
+GW0250,Gajuwaka,Apartment,2,1240,3,0,18,24,1,Semi-Furnished,South,0,1,0,0,0,2.0,2.9,1.2,52.88
+GW0251,Gajuwaka,Apartment,3,1720,3,3,2,23,18,Furnished,East,1,1,0,0,0,3.1,2.1,0.9,52.68
+GW0252,Gajuwaka,Apartment,3,1770,3,3,1,26,4,Unfurnished,West,1,1,1,0,1,3.6,2.5,4.9,71.22
+GW0253,Gajuwaka,Villa,2,1170,2,0,0,3,20,Semi-Furnished,North,2,0,0,0,0,5.7,1.1,3.4,43.51
+GW0254,Gajuwaka,Apartment,2,1220,3,2,17,28,10,Unfurnished,South,0,1,1,1,1,6.8,1.6,4.7,40.96
+GW0255,Gajuwaka,Apartment,2,1210,2,1,3,8,18,Unfurnished,East,1,1,1,0,0,5.9,3.5,2.6,40.56
+GW0256,Gajuwaka,Independent House,3,1800,3,2,0,1,3,Semi-Furnished,East,2,0,1,0,1,1.8,0.6,0.5,88.51
+GW0257,Gajuwaka,Apartment,3,1800,4,1,6,7,3,Unfurnished,South,1,1,1,1,1,3.2,2.5,3.0,76.86
+GW0258,Gajuwaka,Apartment,2,1010,2,0,8,24,16,Semi-Furnished,West,0,1,1,1,1,1.7,0.9,2.9,36.76
+GW0259,Gajuwaka,Apartment,1,420,1,1,13,23,17,Furnished,East,1,1,1,1,1,5.7,3.4,0.4,14.36
+GW0260,Gajuwaka,Independent House,3,1820,3,2,0,1,11,Unfurnished,North,1,0,0,0,0,2.4,2.4,4.3,70.41
+GW0261,Gajuwaka,Apartment,2,1320,1,3,7,24,0,Semi-Furnished,East,0,1,0,0,0,4.4,1.7,3.2,56.08
+GW0262,Gajuwaka,Apartment,3,1600,3,0,7,12,19,Unfurnished,South,1,1,0,0,0,6.4,1.1,3.8,45.23
+GW0263,Gajuwaka,Apartment,2,990,2,3,1,5,8,Semi-Furnished,South,0,1,1,0,0,5.5,1.9,2.6,39.08
+GW0264,Gajuwaka,Apartment,2,1200,1,2,29,29,19,Semi-Furnished,South,1,1,0,0,0,2.7,3.8,3.2,40.99
+GW0265,Gajuwaka,Apartment,4,2330,5,3,17,17,18,Semi-Furnished,West,2,1,1,0,1,3.0,2.1,1.5,80.71
+GW0266,Gajuwaka,Apartment,2,1390,2,3,1,6,17,Semi-Furnished,East,1,1,1,0,1,5.4,2.0,4.9,46.04
+GW0267,Gajuwaka,Apartment,2,1250,2,0,11,29,14,Furnished,West,2,1,0,0,0,4.6,3.0,2.2,43.32
+GW0268,Gajuwaka,Apartment,2,1150,2,0,5,30,14,Furnished,West,0,1,1,0,0,1.2,1.6,1.1,37.91
+GW0269,Gajuwaka,Apartment,2,1090,2,3,8,16,11,Semi-Furnished,South,2,1,1,1,1,7.1,1.8,0.6,38.71
+GW0270,Gajuwaka,Apartment,1,670,1,0,3,24,0,Semi-Furnished,North,2,1,1,1,1,4.3,1.5,3.3,29.07
+GW0271,Gajuwaka,Apartment,1,640,2,0,1,4,8,Semi-Furnished,South,2,1,1,1,0,4.1,0.8,4.9,23.56
+GW0272,Gajuwaka,Independent House,2,1080,3,1,0,2,15,Unfurnished,South,2,0,0,0,0,2.0,2.9,4.5,39.56
+GW0273,Gajuwaka,Apartment,1,900,1,3,7,11,17,Furnished,North,1,1,1,0,1,3.3,3.5,3.6,31.28
+GW0274,Gajuwaka,Apartment,3,1910,3,3,13,21,11,Unfurnished,East,1,1,1,1,1,3.0,3.6,5.0,74.92
+GW0275,Gajuwaka,Independent House,3,1830,3,2,0,3,14,Furnished,East,2,0,1,1,0,2.5,3.5,3.7,81.02
+GW0276,Gajuwaka,Apartment,2,1090,2,0,3,4,0,Unfurnished,East,2,1,1,1,1,4.8,1.9,1.9,45.74
+GW0277,Gajuwaka,Apartment,2,1280,2,1,15,22,9,Unfurnished,North,1,1,0,0,0,4.0,1.3,3.1,39.55
+GW0278,Gajuwaka,Apartment,2,1260,2,2,18,24,10,Furnished,East,0,1,0,0,0,7.2,2.6,0.7,49.51
+GW0279,Gajuwaka,Apartment,3,1760,3,0,11,23,18,Furnished,South,0,1,0,0,0,7.6,3.8,1.3,52.1
+GW0280,Gajuwaka,Apartment,3,1850,3,2,23,25,6,Furnished,East,0,1,0,0,0,2.1,3.0,2.3,74.23
+GW0281,Gajuwaka,Independent House,1,740,1,0,0,2,4,Furnished,South,0,0,1,1,1,1.3,2.1,1.2,34.67
+GW0282,Gajuwaka,Apartment,2,1270,2,1,16,20,7,Semi-Furnished,North,0,1,0,0,0,6.4,2.8,4.8,42.51
+GW0283,Gajuwaka,Apartment,2,1260,1,0,3,18,3,Unfurnished,East,0,1,1,1,0,8.0,3.1,5.0,50.63
+GW0284,Gajuwaka,Apartment,2,1230,2,2,6,27,11,Unfurnished,East,2,1,1,0,0,7.0,3.7,2.0,45.05
+GW0285,Gajuwaka,Apartment,3,1510,3,3,7,13,13,Semi-Furnished,West,0,1,1,0,1,0.7,3.1,3.6,56.64
+GW0286,Gajuwaka,Apartment,2,1200,2,0,3,6,16,Unfurnished,West,1,1,1,1,1,2.4,1.8,2.2,40.19
+GW0287,Gajuwaka,Apartment,1,610,1,3,18,24,20,Furnished,West,1,1,0,0,0,0.8,1.2,1.0,21.16
+GW0288,Gajuwaka,Apartment,2,1050,2,2,3,11,1,Unfurnished,North,0,1,1,0,0,6.7,2.1,1.9,38.26
+GW0289,Gajuwaka,Apartment,2,1370,2,3,27,30,5,Unfurnished,East,2,1,0,0,0,4.9,1.4,1.4,50.69
+GW0290,Gajuwaka,Apartment,2,1380,2,3,5,15,6,Unfurnished,East,2,1,1,0,1,4.4,3.8,1.8,53.48
+GW0291,Gajuwaka,Apartment,3,1860,3,0,14,26,5,Unfurnished,North,2,1,1,1,1,4.7,2.1,1.3,70.51
+GW0292,Gajuwaka,Apartment,1,700,2,2,5,5,17,Unfurnished,South,2,1,0,0,0,2.4,2.0,0.8,22.17
+GW0293,Gajuwaka,Apartment,4,2380,4,2,11,21,2,Semi-Furnished,West,1,1,1,1,1,5.0,1.5,1.3,99.62
+GW0294,Gajuwaka,Apartment,1,670,1,0,11,16,0,Unfurnished,South,2,1,1,0,1,0.7,2.6,4.6,29.96
+GW0295,Gajuwaka,Apartment,3,1730,2,1,15,16,18,Semi-Furnished,West,0,1,1,1,1,5.3,2.2,0.7,54.26
+GW0296,Gajuwaka,Apartment,4,2110,5,3,11,11,20,Furnished,West,2,1,0,0,0,6.0,0.7,1.8,67.88
+GW0297,Gajuwaka,Apartment,4,2270,4,2,15,30,4,Semi-Furnished,East,2,1,0,0,0,5.5,3.5,2.8,81.34
+GW0298,Gajuwaka,Apartment,3,1720,4,1,6,14,6,Semi-Furnished,West,0,1,1,1,0,3.0,1.6,2.0,64.22
+GW0299,Gajuwaka,Apartment,3,1570,3,1,5,26,10,Semi-Furnished,West,1,1,1,1,1,6.7,1.8,2.7,54.12
+GW0300,Gajuwaka,Apartment,3,1700,2,3,8,15,11,Unfurnished,North,1,1,1,1,0,5.9,1.0,0.5,53.42
+GW0301,Gajuwaka,Independent House,3,1700,2,1,0,1,20,Unfurnished,East,0,0,1,1,0,1.5,2.3,3.3,64.4
+GW0302,Gajuwaka,Apartment,2,1390,2,0,13,27,8,Furnished,East,2,1,1,0,1,2.0,2.9,2.9,54.36
+GW0303,Gajuwaka,Apartment,2,1290,2,2,3,8,0,Semi-Furnished,West,0,1,1,1,1,5.3,3.5,3.5,50.2
+GW0304,Gajuwaka,Apartment,2,1190,1,3,1,11,8,Unfurnished,East,0,1,1,1,0,2.7,0.4,3.0,47.82
+GW0305,Gajuwaka,Apartment,3,1740,3,0,10,27,11,Semi-Furnished,East,0,1,1,0,1,1.4,3.9,2.4,63.33
+GW0306,Gajuwaka,Apartment,2,1190,3,1,6,28,10,Furnished,North,2,1,1,0,1,1.7,2.9,1.9,46.74
+GW0307,Gajuwaka,Villa,2,1170,2,1,0,3,10,Semi-Furnished,South,0,0,1,1,1,1.7,1.3,1.4,53.58
+GW0308,Gajuwaka,Apartment,3,1590,3,0,8,15,19,Semi-Furnished,North,1,1,1,0,1,4.1,1.0,2.7,53.95
+GW0309,Gajuwaka,Apartment,2,1170,1,2,3,24,16,Furnished,East,2,1,0,0,0,5.1,1.3,0.4,41.13
+GW0310,Gajuwaka,Apartment,2,1110,2,1,0,12,5,Semi-Furnished,South,0,1,1,0,0,1.8,3.5,1.8,45.04
+GW0311,Gajuwaka,Apartment,2,1050,2,0,20,23,7,Semi-Furnished,North,2,1,0,0,0,5.8,1.3,3.5,39.54
+GW0312,Gajuwaka,Apartment,2,1250,3,1,16,17,14,Unfurnished,North,0,1,1,1,0,2.6,2.0,0.8,43.18
+GW0313,Gajuwaka,Apartment,2,1230,2,3,4,5,8,Unfurnished,East,2,1,1,1,1,2.8,2.9,0.6,45.94
+GW0314,Gajuwaka,Apartment,2,990,2,3,1,15,8,Furnished,North,0,1,1,0,1,2.2,3.5,3.4,36.5
+GW0315,Gajuwaka,Villa,2,1180,2,2,0,2,3,Semi-Furnished,East,0,0,1,0,0,6.4,2.7,2.2,62.66
+GW0316,Gajuwaka,Apartment,2,1300,2,1,2,10,5,Semi-Furnished,North,2,1,1,1,1,7.7,3.1,4.1,51.91
+GW0317,Gajuwaka,Apartment,2,1310,2,3,11,14,15,Semi-Furnished,East,2,1,0,0,0,4.2,0.9,4.7,41.64
+GW0318,Gajuwaka,Villa,3,1820,3,0,0,1,17,Unfurnished,South,2,0,0,0,0,0.8,3.5,4.8,74.95
+GW0319,Gajuwaka,Apartment,2,1190,2,2,5,5,16,Furnished,East,2,1,1,1,1,2.5,1.2,2.3,43.89
+GW0320,Gajuwaka,Apartment,4,2140,5,2,0,8,6,Unfurnished,North,1,1,1,0,1,1.7,0.7,1.5,74.73
+GW0321,Gajuwaka,Apartment,4,2110,5,2,3,24,2,Furnished,East,0,1,0,0,0,6.8,3.9,3.2,80.91
+GW0322,Gajuwaka,Apartment,2,1230,3,0,12,13,3,Semi-Furnished,North,0,1,1,0,0,1.1,1.0,3.3,48.86
+GW0323,Gajuwaka,Apartment,2,1230,2,2,19,20,8,Unfurnished,West,1,1,1,1,1,7.7,0.7,3.2,40.92
+GW0324,Gajuwaka,Apartment,2,1330,2,2,14,19,10,Unfurnished,South,1,1,0,0,0,4.9,2.6,1.8,39.54
+GW0325,Gajuwaka,Apartment,3,1830,4,3,2,18,18,Furnished,North,1,1,1,1,0,4.4,1.4,0.6,54.74
+GW0326,Gajuwaka,Apartment,3,1700,3,0,1,15,18,Unfurnished,West,0,1,1,1,1,6.9,0.7,1.3,49.56
+GW0327,Gajuwaka,Apartment,3,1570,2,2,1,17,0,Unfurnished,East,1,1,1,0,1,0.7,2.5,1.0,66.07
+GW0328,Gajuwaka,Apartment,2,1150,2,3,18,26,14,Semi-Furnished,North,0,1,1,1,1,6.3,3.1,0.9,37.14
+GW0329,Gajuwaka,Apartment,3,1730,3,1,26,30,6,Semi-Furnished,West,0,1,1,1,1,1.4,3.2,4.7,76.12
+GW0330,Gajuwaka,Villa,2,1170,2,2,0,2,4,Semi-Furnished,East,0,0,0,0,0,6.8,0.8,0.4,53.55
+GW0331,Gajuwaka,Apartment,3,1650,4,0,6,22,11,Unfurnished,North,1,1,1,0,1,4.5,2.3,3.1,58.9
+GW0332,Gajuwaka,Apartment,2,1220,2,2,23,30,0,Furnished,East,1,1,0,0,0,1.0,3.3,4.8,54.01
+GW0333,Gajuwaka,Apartment,3,1650,3,2,0,4,7,Unfurnished,East,0,1,0,0,0,6.7,0.8,2.0,51.1
+GW0334,Gajuwaka,Apartment,3,1640,3,0,21,25,11,Unfurnished,East,1,1,0,0,0,0.7,1.0,2.8,59.64
+GW0335,Gajuwaka,Apartment,2,1220,2,0,16,17,5,Unfurnished,West,0,1,1,1,1,1.5,0.2,3.6,44.72
+GW0336,Gajuwaka,Apartment,3,1670,2,2,22,30,12,Unfurnished,East,0,1,1,0,1,6.5,2.2,1.8,58.69
+GW0337,Gajuwaka,Apartment,1,700,1,0,17,19,9,Unfurnished,East,0,1,1,0,1,4.0,0.9,2.5,23.83
+GW0338,Gajuwaka,Independent House,3,1740,3,1,0,1,16,Unfurnished,West,1,0,1,0,0,7.1,3.0,4.1,61.61
+GW0339,Gajuwaka,Apartment,1,540,1,0,4,8,3,Unfurnished,East,2,1,0,0,0,5.3,3.9,3.8,19.3
+GW0340,Gajuwaka,Apartment,4,2180,4,3,2,7,1,Semi-Furnished,East,0,1,1,1,1,5.2,1.0,4.1,96.4
+GW0341,Gajuwaka,Independent House,2,1350,3,2,0,3,11,Furnished,West,0,0,0,0,0,2.7,2.7,4.9,48.87
+GW0342,Gajuwaka,Villa,4,2100,3,3,0,1,5,Unfurnished,East,0,0,1,1,0,1.5,1.0,2.0,101.58
+GW0343,Gajuwaka,Apartment,3,1480,3,0,3,19,14,Unfurnished,South,1,1,1,1,1,7.7,0.3,3.8,48.45
+GW0344,Gajuwaka,Apartment,3,1510,3,0,8,8,1,Furnished,West,2,1,1,1,0,1.3,3.1,3.1,74.39
+GW0345,Gajuwaka,Apartment,3,1710,3,2,0,10,12,Furnished,South,0,1,0,0,0,4.5,1.8,3.4,64.2
+GW0346,Gajuwaka,Apartment,3,1710,3,2,15,26,20,Semi-Furnished,South,1,1,1,0,1,2.5,3.8,3.8,56.22
+GW0347,Gajuwaka,Apartment,4,2220,4,3,2,12,1,Unfurnished,South,2,1,1,1,0,2.5,2.2,3.8,102.59
+GW0348,Gajuwaka,Villa,2,1320,2,3,0,2,6,Semi-Furnished,North,2,0,0,0,0,5.0,0.8,4.5,60.29
+GW0349,Gajuwaka,Villa,3,1420,3,3,0,2,17,Unfurnished,West,1,0,1,0,1,6.5,1.9,1.9,59.88
+GW0350,Gajuwaka,Apartment,1,710,1,0,5,11,11,Unfurnished,North,2,1,1,0,0,6.3,1.0,3.4,21.95
+GW0351,Gajuwaka,Apartment,3,1880,3,1,6,8,3,Semi-Furnished,East,2,1,1,0,1,7.0,3.5,1.6,75.99
+GW0352,Gajuwaka,Independent House,2,1070,2,3,0,1,4,Semi-Furnished,South,2,0,1,1,1,2.7,2.8,3.1,41.58
+GW0353,Gajuwaka,Villa,3,1670,3,2,0,2,16,Semi-Furnished,West,0,0,1,1,1,4.0,1.5,3.8,67.18
+GW0354,Gajuwaka,Apartment,3,1630,2,3,7,7,18,Semi-Furnished,East,0,1,1,1,1,0.6,2.2,4.0,59.62
+GW0355,Gajuwaka,Apartment,2,1090,2,2,6,13,7,Unfurnished,East,0,1,1,1,0,6.1,2.7,2.3,35.4
+GW0356,Gajuwaka,Independent House,2,1150,2,0,0,1,9,Unfurnished,East,2,0,1,0,1,2.8,3.2,2.7,49.07
+GW0357,Gajuwaka,Apartment,3,1870,2,1,0,14,16,Semi-Furnished,East,1,1,1,1,0,4.7,0.5,1.9,66.94
+GW0358,Gajuwaka,Apartment,3,1910,4,3,4,23,3,Furnished,North,0,1,1,1,1,1.8,0.3,1.1,79.95
+GW0359,Gajuwaka,Villa,2,1150,2,2,0,2,4,Unfurnished,East,1,0,1,1,0,6.6,0.6,1.5,51.51
+GW0360,Gajuwaka,Villa,3,1920,3,0,0,3,16,Semi-Furnished,South,0,0,1,1,0,6.6,1.7,4.6,76.24
+GW0361,Gajuwaka,Independent House,4,2230,5,0,0,3,3,Unfurnished,West,2,0,1,0,0,7.1,2.0,1.8,83.7
+GW0362,Gajuwaka,Apartment,2,1380,1,3,10,20,16,Unfurnished,North,1,1,1,1,1,0.8,0.7,4.9,47.99
+GW0363,Gajuwaka,Apartment,2,1180,2,3,7,8,10,Semi-Furnished,West,2,1,1,0,1,7.9,1.8,1.4,41.28
+GW0364,Gajuwaka,Apartment,1,680,2,3,15,26,20,Unfurnished,East,0,1,0,0,0,2.4,1.9,3.7,19.96
+GW0365,Gajuwaka,Apartment,3,1750,3,0,0,4,0,Semi-Furnished,East,1,1,0,0,0,2.8,0.6,3.0,78.63
+GW0366,Gajuwaka,Apartment,2,1540,2,2,0,5,19,Semi-Furnished,North,0,1,1,1,1,2.4,3.7,3.6,48.12
+GW0367,Gajuwaka,Apartment,3,1800,3,3,8,17,4,Unfurnished,North,2,1,1,0,0,2.5,2.5,3.3,76.66
+GW0368,Gajuwaka,Apartment,3,1630,2,2,7,17,0,Unfurnished,West,1,1,1,1,1,4.6,1.7,3.6,61.4
+GW0369,Gajuwaka,Apartment,2,1300,2,2,10,11,15,Unfurnished,West,1,1,0,0,0,2.3,2.1,4.6,41.76
+GW0370,Gajuwaka,Apartment,3,1670,4,1,6,10,11,Furnished,South,1,1,1,0,1,3.5,1.4,2.9,68.09
+GW0371,Gajuwaka,Apartment,3,1660,4,0,4,5,17,Semi-Furnished,South,0,1,1,0,0,5.4,3.4,0.6,55.71
+GW0372,Gajuwaka,Apartment,2,1290,1,1,12,21,2,Semi-Furnished,West,2,1,1,1,1,6.8,2.4,1.6,50.92
+GW0373,Gajuwaka,Apartment,2,1190,2,2,5,14,1,Unfurnished,East,1,1,1,0,1,5.7,2.1,3.6,48.14
+GW0374,Gajuwaka,Apartment,2,1220,2,0,5,7,11,Semi-Furnished,West,2,1,1,1,0,5.0,3.7,2.6,45.4
+GW0375,Gajuwaka,Independent House,2,1190,3,0,0,1,18,Unfurnished,North,0,0,0,0,0,1.6,3.4,2.9,38.27
+GW0376,Gajuwaka,Apartment,2,1230,1,1,21,29,8,Semi-Furnished,North,0,1,0,0,0,6.6,3.3,3.1,44.17
+GW0377,Gajuwaka,Apartment,4,2280,5,3,2,11,16,Semi-Furnished,East,2,1,1,1,0,0.8,1.1,2.1,93.8
+GW0378,Gajuwaka,Apartment,2,980,2,2,18,28,19,Semi-Furnished,East,0,1,1,0,1,2.5,0.8,3.9,34.05
+GW0379,Gajuwaka,Apartment,2,1260,1,2,3,10,18,Unfurnished,West,0,1,1,0,0,0.9,2.8,3.7,41.33
+GW0380,Gajuwaka,Apartment,3,1600,2,2,7,9,10,Unfurnished,South,2,1,1,0,1,5.5,2.0,3.7,58.24
+GW0381,Gajuwaka,Apartment,3,1550,3,0,9,11,14,Unfurnished,East,0,1,1,0,1,3.3,2.8,3.7,47.12
+GW0382,Gajuwaka,Apartment,4,2220,4,1,8,12,11,Semi-Furnished,West,0,1,1,0,1,5.4,3.1,4.5,79.78
+GW0383,Gajuwaka,Apartment,3,1720,3,0,7,7,14,Furnished,East,1,1,0,0,0,3.1,1.3,3.1,56.0
+GW0384,Gajuwaka,Apartment,2,1110,3,3,10,19,11,Unfurnished,East,0,1,0,0,0,3.9,1.3,4.8,35.27
+GW0385,Gajuwaka,Apartment,2,1280,2,3,0,13,11,Semi-Furnished,North,0,1,1,1,0,3.9,2.1,0.9,52.27
+GW0386,Gajuwaka,Apartment,4,2080,4,1,14,23,9,Semi-Furnished,West,0,1,1,0,1,0.8,1.2,3.3,79.46
+GW0387,Gajuwaka,Apartment,3,1670,3,1,13,17,13,Unfurnished,West,0,1,1,1,0,3.7,2.7,3.7,53.95
+GW0388,Gajuwaka,Apartment,4,2170,3,1,1,15,15,Unfurnished,South,0,1,1,1,1,5.3,3.0,2.5,75.38
+GW0389,Gajuwaka,Independent House,2,1180,3,3,0,1,19,Unfurnished,East,2,0,1,0,1,4.6,2.0,1.7,38.39
+GW0390,Gajuwaka,Apartment,3,1740,3,1,2,8,12,Semi-Furnished,East,0,1,1,1,1,1.1,3.0,2.9,64.12
+GW0391,Gajuwaka,Apartment,3,1600,3,3,20,23,2,Semi-Furnished,South,0,1,1,1,1,5.5,2.1,2.0,71.41
+GW0392,Gajuwaka,Apartment,2,1270,2,1,3,6,12,Semi-Furnished,North,0,1,0,0,0,2.8,2.9,4.6,42.62
+GW0393,Gajuwaka,Apartment,3,1720,4,2,23,23,6,Furnished,East,1,1,1,1,1,0.6,1.1,2.0,69.49
+GW0394,Gajuwaka,Apartment,3,1500,2,2,27,30,0,Semi-Furnished,West,2,1,1,1,1,1.7,3.0,1.1,72.26
+GW0395,Gajuwaka,Independent House,1,450,2,1,0,2,1,Furnished,North,1,0,1,1,1,4.2,2.9,3.0,21.11
+GW0396,Gajuwaka,Independent House,2,1190,2,3,0,3,12,Semi-Furnished,West,0,0,0,0,0,2.8,1.2,2.2,49.11
+GW0397,Gajuwaka,Apartment,3,1690,3,2,4,12,19,Furnished,North,0,1,1,1,1,5.7,2.3,0.8,52.84
+GW0398,Gajuwaka,Apartment,2,1180,3,3,2,27,10,Furnished,North,1,1,1,1,0,2.3,3.5,3.0,49.37
+GW0399,Gajuwaka,Independent House,2,1190,2,3,0,3,9,Semi-Furnished,West,0,0,1,1,0,6.3,1.1,2.8,52.53
+GW0400,Gajuwaka,Apartment,2,1210,3,0,10,17,1,Furnished,South,2,1,1,1,1,2.6,3.0,1.1,51.88
+GW0401,Gajuwaka,Apartment,2,1290,1,0,4,24,14,Furnished,West,2,1,0,0,0,5.2,3.8,3.1,42.68
+GW0402,Gajuwaka,Apartment,4,2110,4,2,6,28,1,Semi-Furnished,South,1,1,1,0,1,6.5,3.5,3.0,85.21
+GW0403,Gajuwaka,Apartment,3,1580,3,1,0,28,17,Semi-Furnished,East,2,1,0,0,0,3.4,1.7,3.9,47.78
+GW0404,Gajuwaka,Apartment,2,1070,2,1,5,6,17,Semi-Furnished,West,0,1,1,1,1,0.9,2.5,2.0,38.2
+GW0405,Gajuwaka,Apartment,4,2260,5,0,26,28,20,Furnished,North,0,1,1,1,0,4.5,4.0,1.5,74.5
+GW0406,Gajuwaka,Villa,3,1850,4,1,0,1,5,Semi-Furnished,South,2,0,1,0,1,8.0,2.4,4.8,86.44
+GW0407,Gajuwaka,Apartment,2,1140,2,1,7,19,3,Furnished,East,2,1,1,0,1,7.8,0.6,2.9,46.1
+GW0408,Gajuwaka,Apartment,3,1430,3,1,17,29,6,Semi-Furnished,South,0,1,1,1,1,2.2,0.4,0.4,58.79
+GW0409,Gajuwaka,Apartment,2,1000,2,2,21,21,16,Furnished,East,1,1,1,1,1,6.2,3.2,4.2,36.44
+GW0410,Gajuwaka,Apartment,4,2140,4,2,17,29,4,Unfurnished,West,0,1,1,1,1,3.1,1.8,1.2,81.58
+GW0411,Gajuwaka,Apartment,3,1650,3,1,4,13,18,Semi-Furnished,West,1,1,0,0,0,1.7,1.1,4.0,50.27
+GW0412,Gajuwaka,Apartment,3,1670,3,0,4,12,3,Semi-Furnished,West,2,1,0,0,0,5.5,1.5,3.6,61.67
+GW0413,Gajuwaka,Apartment,1,670,1,2,9,12,1,Furnished,South,2,1,1,0,1,4.3,3.1,4.9,28.81
+GW0414,Gajuwaka,Apartment,3,1680,2,0,6,13,4,Furnished,North,1,1,1,1,1,4.5,2.0,4.8,68.01
+GW0415,Gajuwaka,Apartment,1,790,1,1,19,22,15,Semi-Furnished,South,2,1,0,0,0,6.7,3.5,1.6,25.81
+GW0416,Gajuwaka,Apartment,2,1120,2,1,14,16,12,Semi-Furnished,West,1,1,1,1,1,3.0,3.0,3.9,36.73
+GW0417,Gajuwaka,Apartment,2,1100,3,0,0,23,7,Unfurnished,South,2,1,0,0,0,5.5,3.9,1.8,35.24
+GW0418,Gajuwaka,Apartment,3,1760,3,1,11,15,13,Furnished,West,0,1,1,1,0,3.2,3.6,3.3,63.77
+GW0419,Gajuwaka,Apartment,2,1020,1,1,4,12,13,Unfurnished,North,1,1,0,0,0,0.8,1.2,3.1,31.9
+GW0420,Gajuwaka,Independent House,4,2270,4,3,0,1,11,Semi-Furnished,North,1,0,1,1,1,3.3,2.7,0.6,104.73
+GW0421,Gajuwaka,Apartment,3,1720,3,3,5,18,10,Semi-Furnished,North,1,1,1,0,1,7.6,0.3,0.3,59.09
+GW0422,Gajuwaka,Apartment,1,650,2,0,10,28,2,Semi-Furnished,North,0,1,1,1,0,4.1,4.0,0.6,26.65
+GW0423,Gajuwaka,Apartment,1,840,1,2,9,27,5,Unfurnished,West,0,1,1,1,1,1.3,1.2,0.9,32.32
+GW0424,Gajuwaka,Apartment,1,600,1,2,0,10,11,Unfurnished,North,2,1,0,0,0,5.7,2.7,1.5,19.11
+GW0425,Gajuwaka,Apartment,3,1940,4,1,13,16,2,Furnished,South,0,1,0,0,0,7.7,3.4,4.6,66.22
+GW0426,Gajuwaka,Apartment,3,1690,4,1,3,23,9,Semi-Furnished,West,1,1,1,1,1,7.3,0.8,2.7,59.77
+GW0427,Gajuwaka,Apartment,2,1050,2,3,7,20,2,Unfurnished,North,1,1,1,0,0,4.8,3.4,4.0,37.05
+GW0428,Gajuwaka,Apartment,3,1720,2,1,1,5,16,Semi-Furnished,East,1,1,1,1,1,3.3,0.2,4.2,59.21
+GW0429,Gajuwaka,Apartment,1,550,1,0,3,19,2,Unfurnished,West,0,1,1,1,0,4.9,1.9,3.8,17.13
+GW0430,Gajuwaka,Apartment,3,1630,2,1,2,5,1,Furnished,South,0,1,1,1,1,6.6,2.0,2.1,61.58
+GW0431,Gajuwaka,Independent House,4,2270,4,1,0,1,13,Unfurnished,North,0,0,0,0,0,7.0,1.6,4.4,82.57
+GW0432,Gajuwaka,Villa,3,1770,3,1,0,1,4,Unfurnished,East,0,0,0,0,0,6.6,2.4,3.8,83.08
+GW0433,Gajuwaka,Apartment,3,1640,4,0,2,6,7,Unfurnished,North,0,1,1,1,1,3.9,3.7,3.8,65.92
+GW0434,Gajuwaka,Villa,3,1820,3,0,0,2,6,Semi-Furnished,South,0,0,1,0,1,1.4,1.4,4.5,101.39
+GW0435,Gajuwaka,Apartment,1,800,1,3,19,19,4,Semi-Furnished,East,0,1,1,0,1,4.8,2.4,3.1,33.56
+GW0436,Gajuwaka,Villa,2,1350,2,0,0,3,15,Semi-Furnished,East,2,0,1,1,1,1.7,3.5,2.8,62.79
+GW0437,Gajuwaka,Villa,2,1250,2,2,0,1,14,Semi-Furnished,West,1,0,1,1,0,1.0,3.1,4.5,54.35
+GW0438,Gajuwaka,Apartment,2,1340,2,2,0,6,5,Unfurnished,North,0,1,1,1,1,4.2,0.4,2.4,54.2
+GW0439,Gajuwaka,Apartment,3,1500,4,2,5,25,14,Unfurnished,West,1,1,1,0,1,5.4,3.8,4.1,48.75
+GW0440,Gajuwaka,Villa,3,1680,4,3,0,3,14,Unfurnished,South,0,0,1,0,1,6.9,0.4,0.6,79.1
+GW0441,Gajuwaka,Independent House,3,1610,3,0,0,2,11,Furnished,South,1,0,0,0,0,6.4,2.4,0.3,58.94
+GW0442,Gajuwaka,Villa,2,1200,1,1,0,2,12,Unfurnished,North,0,0,1,1,1,6.9,2.4,2.8,57.92
+GW0443,Gajuwaka,Apartment,3,1650,3,0,12,14,19,Furnished,West,0,1,1,1,1,6.2,3.2,0.6,53.62
+GW0444,Gajuwaka,Apartment,2,1170,2,2,10,27,9,Unfurnished,East,0,1,1,1,1,5.8,0.8,4.9,45.92
+GW0445,Gajuwaka,Independent House,2,1400,3,2,0,3,8,Unfurnished,South,1,0,0,0,0,0.6,0.9,0.3,62.21
+GW0446,Gajuwaka,Apartment,3,1690,3,3,6,7,11,Unfurnished,South,1,1,1,0,1,5.2,3.1,3.7,53.23
+GW0447,Gajuwaka,Apartment,4,2280,4,1,21,26,17,Unfurnished,West,1,1,1,1,1,1.4,0.8,1.4,76.78
+GW0448,Gajuwaka,Apartment,3,1680,3,0,10,12,14,Semi-Furnished,North,1,1,1,1,0,0.9,2.0,4.8,57.33
+GW0449,Gajuwaka,Apartment,1,680,1,3,17,29,1,Semi-Furnished,South,2,1,1,1,1,1.7,3.0,2.1,28.01
+GW0450,Gajuwaka,Apartment,3,1710,3,2,1,13,9,Unfurnished,North,2,1,1,1,1,6.7,2.7,0.4,62.84
+GW0451,Gajuwaka,Apartment,1,720,1,3,25,27,15,Semi-Furnished,East,1,1,0,0,0,6.1,1.0,0.4,23.28
+GW0452,Gajuwaka,Apartment,3,1840,3,1,11,18,4,Semi-Furnished,North,1,1,1,1,1,7.6,1.4,2.9,71.2
+GW0453,Gajuwaka,Apartment,3,1890,3,1,15,16,20,Furnished,South,1,1,1,0,1,7.8,3.9,4.9,61.33
+GW0454,Gajuwaka,Independent House,2,1220,2,1,0,1,16,Furnished,South,0,0,1,0,1,7.2,1.9,4.9,38.25
+GW0455,Gajuwaka,Apartment,1,730,1,2,5,26,17,Semi-Furnished,West,1,1,0,0,0,1.5,0.4,1.9,25.74
+GW0456,Gajuwaka,Apartment,2,1060,2,0,2,5,1,Furnished,North,0,1,0,0,0,7.1,1.0,2.6,38.6
+GW0457,Gajuwaka,Apartment,4,2220,5,3,3,16,12,Semi-Furnished,West,2,1,0,0,0,6.8,1.5,0.8,74.38
+GW0458,Gajuwaka,Villa,2,1290,2,0,0,3,11,Semi-Furnished,North,1,0,1,0,0,7.0,4.0,2.8,58.17
+GW0459,Gajuwaka,Apartment,3,1810,2,1,18,18,13,Semi-Furnished,East,2,1,0,0,0,1.6,1.4,3.1,71.98
+GW0460,Gajuwaka,Apartment,3,1730,3,1,10,10,17,Unfurnished,West,2,1,1,1,1,1.4,0.3,1.5,59.5
+GW0461,Gajuwaka,Apartment,3,1810,3,2,20,21,7,Semi-Furnished,West,1,1,1,0,0,7.4,2.1,3.2,55.73
+GW0462,Gajuwaka,Apartment,2,1240,2,2,13,14,11,Furnished,West,2,1,1,1,0,1.8,0.5,4.5,49.87
+GW0463,Gajuwaka,Apartment,4,2360,4,3,6,9,14,Unfurnished,West,1,1,0,0,0,3.3,1.2,0.3,75.8
+GW0464,Gajuwaka,Villa,2,1220,3,3,0,1,15,Furnished,East,0,0,1,0,0,3.9,4.0,1.4,50.71
+GW0465,Gajuwaka,Apartment,3,1670,3,0,22,22,16,Furnished,North,0,1,1,1,1,1.4,2.9,1.3,63.75
+GW0466,Gajuwaka,Apartment,3,1750,3,0,6,11,7,Unfurnished,West,0,1,1,1,1,0.7,0.4,0.9,66.45
+GW0467,Gajuwaka,Independent House,3,1390,3,3,0,2,20,Semi-Furnished,South,2,0,1,0,0,8.0,1.9,1.1,40.94
+GW0468,Gajuwaka,Apartment,4,2270,3,1,4,20,0,Furnished,East,1,1,1,1,0,7.1,0.9,3.2,99.55
+GW0469,Gajuwaka,Independent House,2,790,2,0,0,3,10,Furnished,North,0,0,1,0,1,7.3,0.7,0.8,29.74
+GW0470,Gajuwaka,Apartment,2,1000,2,3,12,14,12,Unfurnished,East,1,1,0,0,0,2.6,2.4,3.8,33.01
+GW0471,Gajuwaka,Apartment,2,1240,2,2,7,10,1,Unfurnished,North,0,1,1,0,1,2.2,2.1,4.5,48.02
+GW0472,Gajuwaka,Villa,2,1240,1,0,0,2,9,Semi-Furnished,West,2,0,1,0,1,3.7,3.0,4.7,65.23
+GW0473,Gajuwaka,Apartment,2,1060,3,3,4,22,12,Unfurnished,West,2,1,1,1,0,3.9,3.6,3.4,36.81
+GW0474,Gajuwaka,Apartment,2,1110,2,2,0,18,12,Unfurnished,North,0,1,1,1,1,0.5,1.1,1.2,40.31
+GW0475,Gajuwaka,Villa,2,1340,3,2,0,1,2,Unfurnished,South,2,0,0,0,0,6.3,3.7,0.7,59.94
+GW0476,Gajuwaka,Apartment,2,1140,2,3,17,24,5,Unfurnished,West,1,1,1,1,1,8.0,2.2,1.4,43.25
+GW0477,Gajuwaka,Apartment,2,1440,1,1,3,4,5,Semi-Furnished,South,0,1,1,1,1,4.5,1.2,4.8,61.41
+GW0478,Gajuwaka,Apartment,3,1710,3,1,14,14,13,Semi-Furnished,East,2,1,1,0,1,3.4,3.4,4.8,66.09
+GW0479,Gajuwaka,Apartment,3,1750,3,2,5,11,6,Semi-Furnished,West,0,1,0,0,0,3.4,0.3,2.1,66.17
+GW0480,Gajuwaka,Apartment,2,1370,2,0,16,19,12,Semi-Furnished,West,0,1,1,0,1,1.2,2.3,1.8,53.17
+GW0481,Gajuwaka,Apartment,2,1200,2,0,8,11,15,Semi-Furnished,South,0,1,0,0,0,2.5,2.9,2.7,35.26
+GW0482,Gajuwaka,Apartment,2,1080,2,3,8,30,16,Unfurnished,East,1,1,1,0,1,4.3,1.3,1.7,33.2
+GW0483,Gajuwaka,Apartment,3,1700,4,0,10,12,3,Unfurnished,West,1,1,1,1,1,3.7,3.5,4.9,66.94
+GW0484,Gajuwaka,Apartment,2,1190,2,2,1,18,18,Unfurnished,West,0,1,1,1,1,4.6,1.1,1.3,35.11
+GW0485,Gajuwaka,Independent House,1,520,1,1,0,2,3,Unfurnished,South,0,0,1,0,1,6.9,3.4,2.0,19.26
+GW0486,Gajuwaka,Apartment,2,1160,2,0,27,28,0,Unfurnished,West,0,1,1,1,1,2.2,0.5,2.3,43.49
+GW0487,Gajuwaka,Independent House,2,1110,2,2,0,2,0,Unfurnished,South,2,0,1,0,1,0.7,0.8,0.9,47.36
+GW0488,Gajuwaka,Apartment,2,1290,3,3,24,25,4,Unfurnished,North,2,1,0,0,0,0.8,1.6,2.1,50.1
+GW0489,Gajuwaka,Villa,3,1710,3,1,0,1,18,Semi-Furnished,North,2,0,0,0,0,1.5,3.4,4.3,70.83
+GW0490,Gajuwaka,Apartment,3,1680,3,0,3,5,4,Semi-Furnished,South,1,1,0,0,0,4.8,0.7,1.0,58.05
+GW0491,Gajuwaka,Apartment,3,1700,3,0,18,23,14,Furnished,East,1,1,1,0,1,6.6,3.5,3.0,61.04
+GW0492,Gajuwaka,Independent House,3,1730,3,0,0,3,8,Semi-Furnished,West,2,0,0,0,0,7.2,1.1,2.2,63.29
+GW0493,Gajuwaka,Apartment,3,1780,3,3,27,30,0,Semi-Furnished,North,1,1,0,0,0,5.3,1.9,1.1,76.47
+GW0494,Gajuwaka,Apartment,2,1080,2,1,10,22,9,Unfurnished,East,1,1,1,1,1,3.5,1.5,0.4,40.3
+GW0495,Gajuwaka,Apartment,3,1600,3,1,12,18,0,Semi-Furnished,East,0,1,1,1,1,1.7,0.6,1.6,75.21
+GW0496,Gajuwaka,Apartment,2,1310,2,0,13,30,9,Unfurnished,East,1,1,0,0,0,3.5,3.8,0.6,46.47
+GW0497,Gajuwaka,Apartment,2,1140,1,1,22,25,11,Semi-Furnished,South,0,1,1,0,0,3.0,1.9,2.1,37.47
+GW0498,Gajuwaka,Apartment,3,1550,3,3,2,16,10,Semi-Furnished,North,0,1,1,1,1,7.0,2.8,4.1,53.83
+GW0499,Gajuwaka,Apartment,2,1240,2,1,1,4,5,Semi-Furnished,West,2,1,0,0,0,4.2,2.4,3.7,41.76
+GW0500,Gajuwaka,Apartment,2,1240,2,2,0,6,16,Unfurnished,North,2,1,1,1,1,2.2,2.1,4.8,42.0
